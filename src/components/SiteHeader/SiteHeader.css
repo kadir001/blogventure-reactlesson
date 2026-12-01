@@ -24,6 +24,11 @@
 }
 
 .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #222;
+    padding: 0.5rem 1rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -31,6 +36,6 @@
 
 .site-logo {
     display: block;
-    width: 140px;
+    width: 100px;
     height: auto;
 }
