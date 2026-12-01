@@ -9,8 +9,8 @@ function SiteHeader() {
 
             <nav className="site-nav" aria-label="Hoofdnavigatie">
                 <NavLink to="/" end>Home</NavLink>
-                <NavLink to="/posts">Alle posts</NavLink>
-                <NavLink to="/posts/nieuw">Nieuwe post</NavLink>
+                <NavLink to="/posts" end>Alle posts</NavLink>
+                <NavLink to="/posts/nieuw" end>Nieuwe post</NavLink>
             </nav>
         </header>
     )
