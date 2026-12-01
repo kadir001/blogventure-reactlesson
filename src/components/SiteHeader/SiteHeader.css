@@ -1,0 +1,36 @@
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #222;
+    padding: 1rem 2rem;
+}
+
+.site-nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.site-nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.site-nav a.active {
+    color: #ffd166;
+    font-weight: bold;
+    border-bottom: 2px solid currentColor;
+    padding-bottom: 0.25rem;
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.site-logo {
+    display: block;
+    width: 140px;
+    height: auto;
+}

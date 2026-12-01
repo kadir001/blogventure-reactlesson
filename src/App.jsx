@@ -1,12 +1,27 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import './App.css'
-import logo from './assets/logo-white.png'
+
+import SiteHeader from "./components/SiteHeader/SiteHeader.jsx";
+import Home from './components/Home/Home.jsx'
+import PostPagina from './components/PostPage/PostPagina.jsx'
+import NieuwePostpagina from './components/NewPostPage/NieuwePostPagina.jsx'
+
 
 function App() {
     return (
-        <div className="page-container">
-            <img src={logo} alt="Company logo"/>
-            <h1>Begin hier met het maken van jouw blog-applicatie!</h1>
-        </div>
+        <BrowserRouter>
+            <div className="page-container">
+                <SiteHeader />
+
+                <main>
+                    <Routes>
+                        <Route path="/" element={<Home />} />
+                        <Route path="/posts" element={<PostPagina />} />
+                        <Route path="/posts/nieuw" element={<NieuwePostpagina />} />
+                    </Routes>
+                </main>
+            </div>
+        </BrowserRouter>
     )
 }
 
