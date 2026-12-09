@@ -5,6 +5,11 @@
   --color-secondary: #2C2F39;
   --color-tertiary: #50535C;
   --color-white: #FFFFFF;
+
+  --color-dark: #2c2f39;
+  --color-grey: #50535c;
+  --color-light: #e8e9ed;
+  --color-cream: #ffebc6;
 }
 
 * {
@@ -14,44 +19,28 @@
 }
 
 body {
-  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  -webkit-text-size-adjust: 100%;
+  font-family: Arial, sans-serif;
+  background-color: var(--color-light);
+  color: var(--color-dark);
+  line-height: 1.6;
 }
 
-button, input, select, textarea {
-  font-family: inherit;
+h1, h2, h3 {
+  color: var(--color-dark);
 }
 
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
-  margin-block: 0.67em;
+button,
+input,
+textarea {
+  font: inherit;
 }
 
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
-  margin-block: 0.67em;
+.outer-container {
+  width: 100%;
+  padding: 2rem;
 }
 
-h2 {
-  margin-block: 0.83em;
-}
-
-h3 {
-  margin-block: 1em;
-}
-
-h4 {
-  margin-block: 1.33em;
-}
-
-p {
-  margin-block: 0.5em;
+.inner-container {
+  max-width: 1100px;
+  margin: 0 auto;
 }
