@@ -1,5 +1,7 @@
 import {useState} from "react";
 import calculateReadTime from "../../helpers/berekenLeestijd.js";
+import FormInput from "../../components/FormInput/FormInput.jsx";
+import FormTextarea from "../../components/FormTextArea/FormTextarea.jsx";
 
 function NieuwePostpagina() {
     const [title, setTitle] = useState("");
@@ -30,46 +32,33 @@ function NieuwePostpagina() {
         <section>
             <h1>Nieuwe post</h1>
                 <form onSubmit={handleSubmit}>
-                    <label htmlFor="title">Titel</label>
-                    <input
+
+                    <FormInput
+                        label="Titel"
                         id="title"
-                        name="title"
-                        type="text"
                         value={title}
                         onChange={(event) => setTitle(event.target.value)}
-                        required
                     />
 
-                    <label htmlFor="subtitle">Subtitel</label>
-                    <input
+                     <FormInput
+                        label="subtitle"
                         id="subtitle"
-                        name="subtitle"
-                        type="text"
                         value={subtitle}
                         onChange={(event) => setSubtitle(event.target.value)}
-                        required
                     />
 
-                    <label htmlFor="author">Auteur</label>
-                    <input
+                    <FormInput
+                        label="author"
                         id="author"
-                        name="author"
-                        type="text"
                         value={author}
                         onChange={(event) => setAuthor(event.target.value)}
-                        required
                     />
 
-                    <label htmlFor="content">Inhoud</label>
-                    <textarea
+                    <FormTextarea
+                        label="Inhoud"
                         id="content"
-                        name="content"
-                        rows="6"
                         value={content}
                         onChange={(event) => setContent(event.target.value)}
-                        minLength={300}
-                        maxLength={2000}
-                        required
                     />
 
                     <button type="submit">Post aanmaken</button>
