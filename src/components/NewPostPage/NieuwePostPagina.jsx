@@ -39,28 +39,28 @@ function NieuwePostpagina() {
                         value={title}
                         onChange={(event) => setTitle(event.target.value)}
                     />
-
+                    <br />
                      <FormInput
                         label="subtitle"
                         id="subtitle"
                         value={subtitle}
                         onChange={(event) => setSubtitle(event.target.value)}
                     />
-
+                    <br />
                     <FormInput
                         label="author"
                         id="author"
                         value={author}
                         onChange={(event) => setAuthor(event.target.value)}
                     />
-
+                    <br />
                     <FormTextarea
                         label="Inhoud"
                         id="content"
                         value={content}
                         onChange={(event) => setContent(event.target.value)}
                     />
-
+                    <br />
                     <button type="submit">Post aanmaken</button>
                 </form>
         </section>
