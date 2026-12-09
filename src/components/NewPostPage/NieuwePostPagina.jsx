@@ -29,7 +29,7 @@ function NieuwePostpagina() {
     return (
         <section>
             <h1>Nieuwe post</h1>
-                <form>
+                <form onSubmit={handleSubmit}>
                     <label htmlFor="title">Titel</label>
                     <input
                         id="title"
