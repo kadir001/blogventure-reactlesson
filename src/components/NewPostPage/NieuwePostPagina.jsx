@@ -1,4 +1,5 @@
 import {useState} from "react";
+import calculateReadTime from "../../helpers/berekenLeestijd.js";
 
 function NieuwePostpagina() {
     const [title, setTitle] = useState("");
@@ -6,10 +7,28 @@ function NieuwePostpagina() {
     const [author, setAuthor] = useState("");
     const [content, setContent] = useState("");
 
+
+    function handleSubmit(event) {
+        event.preventDefault();
+
+        const newPost = {
+            title: title,
+            subtitle: subtitle,
+            content: content,
+            author: author,
+            created: new Date().toISOString(),
+            readTime: calculateReadTime(content),
+            comments: 0,
+            shares: 0
+        };
+
+        console.log(newPost);
+    }
+
+
     return (
         <section>
             <h1>Nieuwe post</h1>
-            <form>
                 <form>
                     <label htmlFor="title">Titel</label>
                     <input
