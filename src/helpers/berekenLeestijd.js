@@ -1,6 +1,9 @@
 
 function calculateReadTime(content) {
-    const words = content.trim().split(/\s+/).length;
+    const trimmedContent = content.trim();
+    if (!trimmedContent) return 0;
+
+    const words = trimmedContent.split(/\s+/).length;
 
     const readTime = (words / 100) * 0.3;
 

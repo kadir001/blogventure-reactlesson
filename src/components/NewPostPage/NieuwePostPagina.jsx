@@ -1,9 +1,11 @@
 import {useState} from "react";
+import { useNavigate } from "react-router-dom";
 import calculateReadTime from "../../helpers/berekenLeestijd.js";
 import FormInput from "../../components/FormInput/FormInput.jsx";
 import FormTextarea from "../../components/FormTextArea/FormTextarea.jsx";
 
 function NieuwePostpagina() {
+    const navigate = useNavigate();
     const [title, setTitle] = useState("");
     const [subtitle, setSubtitle] = useState("");
     const [author, setAuthor] = useState("");
@@ -25,6 +27,7 @@ function NieuwePostpagina() {
         };
 
         console.log(newPost);
+        navigate('/posts');
     }
 
 
