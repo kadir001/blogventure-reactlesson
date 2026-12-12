@@ -2,7 +2,7 @@ import { NavLink } from 'react-router-dom'
 import logo from '../../assets/logo-white.png'
 import './SiteHeader.css'
 
-function SiteHeader() {
+function Header() {
     return (
         <header className="site-header">
             <img className="site-logo" src={logo} alt="Logo" />
@@ -16,4 +16,4 @@ function SiteHeader() {
     )
 }
 
-export default SiteHeader
+export default Header
